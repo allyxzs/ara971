@@ -1,0 +1,12 @@
+{
+  "candidatos": [
+    {"nome": "Liga Aurora-9", "composicao": "Al-Li fictícia", "resistenciaMPa": 620, "condutividade": 18, "custoKg": 145, "densidade": 2.6, "incertezaPct": 12},
+    {"nome": "Aço Litoral X", "composicao": "Fe-Cr fictício", "resistenciaMPa": 540, "condutividade": 7, "custoKg": 18, "densidade": 7.8, "incertezaPct": 6},
+    {"nome": "Cobre-Grafite CG-3", "composicao": "Cu-C fictício", "resistenciaMPa": 310, "condutividade": 48, "custoKg": 96, "densidade": 6.9, "incertezaPct": 8},
+    {"nome": "Espuma Cerâmica Oca", "composicao": "espuma fictícia", "resistenciaMPa": 95, "condutividade": 0.05, "custoKg": 41, "densidade": 0.6, "incertezaPct": 20}
+  ],
+  "pesoResistencia": 40,
+  "pesoCondutividade": 30,
+  "pesoCusto": 20,
+  "pesoDensidade": 10
+}
