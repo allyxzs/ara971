@@ -1,0 +1,18 @@
+[package]
+name = "ara971"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 971 Materiais por IA — triagem simulada e rotulada de candidatos fictícios, fronteira de Pareto e incerteza, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara971"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara971"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
